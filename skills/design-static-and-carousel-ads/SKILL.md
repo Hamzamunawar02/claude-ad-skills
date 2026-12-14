@@ -1,0 +1,14 @@
+---
+name: design-static-and-carousel-ads
+description: "Design paid-ad creative briefs for static images and carousels from brand assets, product photos, or a landing page. Use for concepts, layouts, image prompts, and card-by-card copy."
+license: MIT
+---
+
+# Design Static And Carousel Ads
+
+Ask where the ads run, what real assets may be used, and which product or offer the audience should see. Identify the actual placement before specifying dimensions; label any unavailable editor preview.
+
+1. Make 2–3 concepts with distinct visual ideas: product in context, annotated workflow/proof, or a clear offer. Specify layout, focal point, headline hierarchy, palette from the brand kit, contrast, crop and safe area notes. Test thumbnail readability against the selected placement.
+2. For a carousel, map opening promise → proof/use case → relevant CTA, with each card independently understandable. Include card-level copy and destination when the format allows it. Keep the layout consistent, and test if the primary message survives shuffled delivery.
+3. Provide editable brief or image prompts if requested. Use licensed/brand-owned assets; any generated imagery is a concept unless it is a truthful product depiction. Do not invent screenshots, ratings, performance charts, or before/after results.
+4. Return variant names, asset list and copy deck; add a mobile preview checklist and a single visual variable to test. Creative only; no upload into an ad account.

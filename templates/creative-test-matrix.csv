@@ -1,0 +1,3 @@
+test_id,channel,placement,variant_id,role,variable,hypothesis,primary_metric,guardrail,landing_url,evidence_gate,launch_status
+demo-001,Meta,Feed,hook-control,control,first headline,Product demo will yield more qualified product-page visits,qualified_visits_per_impression,purchase_rate,https://example.com/products/daily-bottle,Wait for the prespecified window and sample before comparing,draft
+demo-001,Meta,Feed,hook-demo,challenger,first headline,Product demo will yield more qualified product-page visits,qualified_visits_per_impression,purchase_rate,https://example.com/products/daily-bottle,Wait for the prespecified window and sample before comparing,draft

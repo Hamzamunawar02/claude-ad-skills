@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="tile" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#4428ba"/><stop offset="1" stop-color="#2764df"/></linearGradient><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f5f1ff"/><stop offset="1" stop-color="#e1f4ff"/></linearGradient><pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="3" cy="3" r="1.5" fill="#332c71" fill-opacity=".13"/></pattern></defs>
+<rect width="1280" height="640" fill="url(#paper)"/>
+<circle cx="1098" cy="328" r="352" fill="#dad7fb" fill-opacity=".72"/>
+<circle cx="1107" cy="328" r="274" fill="none" stroke="#8c92e8" stroke-opacity=".34" stroke-width="2"/>
+<rect x="835" y="85" width="343" height="467" rx="46" fill="url(#dots)"/>
+<circle cx="1224" cy="539" r="105" fill="#80d7f0" fill-opacity=".24"/>
+<g transform="translate(810 125) scale(.76)"><rect x="36" y="36" width="440" height="440" rx="114" fill="url(#tile)"/>
+  <rect x="52" y="52" width="408" height="408" rx="98" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="2"/>
+  <circle cx="243" cy="271" r="141" fill="#fff" fill-opacity=".08"/>
+  <path d="M133 274v-25c0-17 14-31 31-31h37l92-46c9-4 19 2 19 12v155c0 10-10 16-19 12l-92-46h-37c-17 0-31-14-31-31z" fill="#f5fcff" stroke="#14265a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M207 220v81M163 305l16 51c2 8 8 13 16 13h16c9 0 15-9 12-17l-15-47" fill="none" stroke="#14265a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M213 225l89-43v157l-89-43z" fill="#c6f8f0"/>
+  <path d="M345 228l34-20m-26 53h43m-51 32 34 20" fill="none" stroke="#e8ffae" stroke-width="14" stroke-linecap="round"/>
+  <path d="M371 116c3 17 8 22 24 25-16 3-21 8-24 25-3-17-8-22-24-25 16-3 21-8 24-25z" fill="#e8ffae"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="82" y="107" width="231" height="45" rx="22.5" fill="#ddd5fc"/>
+<text x="105" y="136" fill="#463099" font-size="18" font-weight="700" letter-spacing="1.1">AUTOMATIONS.APP</text>
+<text x="76" y="266" fill="#192148" font-size="78" font-weight="700" letter-spacing="-2.5">Ads Creation</text>
+<text x="76" y="350" fill="#192148" font-size="78" font-weight="700" letter-spacing="-2.5">&amp; Copy</text>
+<path d="M82 397h614" stroke="#8774c4" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 10"/>
+<text x="82" y="453" fill="#363864" font-size="27">From landing page to ad creative.</text>
+<text x="82" y="499" fill="#545b82" font-size="21">12 skills for copy, creative briefs, QA and testing</text>
+</g></svg>
