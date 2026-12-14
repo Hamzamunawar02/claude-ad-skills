@@ -1,4 +1,4 @@
-![Ads Creation & Copy, Automations.app](assets/readme-cover.png)
+![Ads Creation & Copy, Automations.app](assets/ads-creation-and-copy-cover.png)
 
 # Ads Creation & Copy - Automations.app
 
