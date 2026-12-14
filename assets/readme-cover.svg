@@ -14,8 +14,8 @@
   <path d="M345 228l34-20m-26 53h43m-51 32 34 20" fill="none" stroke="#e8ffae" stroke-width="14" stroke-linecap="round"/>
   <path d="M371 116c3 17 8 22 24 25-16 3-21 8-24 25-3-17-8-22-24-25 16-3 21-8 24-25z" fill="#e8ffae"/></g>
 <g font-family="DejaVu Sans, sans-serif">
-<rect x="82" y="107" width="231" height="45" rx="22.5" fill="#ddd5fc"/>
-<text x="105" y="136" fill="#463099" font-size="18" font-weight="700" letter-spacing="1.1">AUTOMATIONS.APP</text>
+<rect id="brand-badge" x="82" y="107" width="280" height="45" rx="22.5" fill="#ddd5fc"/>
+<text id="brand-label" x="222" y="136" text-anchor="middle" fill="#463099" font-size="18" font-weight="700" letter-spacing="1.1">AUTOMATIONS.APP</text>
 <text x="76" y="266" fill="#192148" font-size="78" font-weight="700" letter-spacing="-2.5">Ads Creation</text>
 <text x="76" y="350" fill="#192148" font-size="78" font-weight="700" letter-spacing="-2.5">&amp; Copy</text>
 <path d="M82 397h614" stroke="#8774c4" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 10"/>
