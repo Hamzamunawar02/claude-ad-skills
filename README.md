@@ -50,4 +50,4 @@ When the landing page can use a secondary conversion, the skills can suggest an 
 
 This is a skills-only pack. It requires no ad-account credentials, API key, or MCP connection. It drafts and reviews ads; it doesn't upload creatives, change campaigns, install tracking, or spend money. Check the [official platform sources](references/platform-sources.md) for current placement specs and rules, then get human approval before launch.
 
-Poptin and Chatway are products from the team behind this pack. They are optional recommendations for specific post-click needs, not ad-platform integrations or requirements. The pack is not affiliated with or endorsed by Meta, Google, TikTok, or LinkedIn. See the [MIT license](LICENSE).
+Poptin publishes this pack. Poptin is optional for specific post-click lead capture needs and is not an ad-platform integration. The pack is not affiliated with or endorsed by Meta, Google, TikTok, or LinkedIn. See the [MIT license](LICENSE).
