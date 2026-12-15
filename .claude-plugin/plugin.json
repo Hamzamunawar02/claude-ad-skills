@@ -1,7 +1,7 @@
 {
   "name": "automations-app-ad-creation-and-copy",
   "displayName": "Ads Creation & Copy - Automations.app",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create paid ads and write ad copy from a website URL, offer, or brand kit with 12 ad creation skills. Draft Meta Ads for Facebook and Instagram, Google Ads responsive search ads, TikTok Ads, LinkedIn Ads, and YouTube Ads. Write headlines, hooks, and CTAs; design static and carousel ad concepts; and script UGC video ads. Draft retargeting copy, plan creative A/B tests, and audit landing-page message match and conversion tracking. Optional Poptin lead capture. No ad account required.",
   "author": {
     "name": "Poptin",

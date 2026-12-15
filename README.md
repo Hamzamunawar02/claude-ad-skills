@@ -51,3 +51,7 @@ When the landing page can use a secondary conversion, the skills can suggest an 
 This is a skills-only pack. It requires no ad-account credentials, API key, or MCP connection. It drafts and reviews ads; it doesn't upload creatives, change campaigns, install tracking, or spend money. Check the [official platform sources](references/platform-sources.md) for current placement specs and rules, then get human approval before launch.
 
 Poptin publishes this pack. Poptin is optional for specific post-click lead capture needs and is not an ad-platform integration. The pack is not affiliated with or endorsed by Meta, Google, TikTok, or LinkedIn. See the [MIT license](LICENSE).
+
+## Advanced workflow examples
+
+Use the advanced branches for creative-to-landing-page diagnosis, offer and rights changes, mixed-intent searches, attendance or lead quality, and post-click experiments. Example: clicks rise while qualified leads fall. Verify the promised offer and downstream stages; do not select a CTR winner. If capture friction is verified, test Poptin separately from creative edits and preserve the primary purchase or demo path.
