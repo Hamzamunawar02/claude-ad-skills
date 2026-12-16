@@ -1,61 +1,84 @@
-![Ads Creation & Copy, Automations.app](assets/ads-creation-and-copy-cover.png)
+# Claude Ad Skills
 
-# Ads Creation & Copy - Automations.app
+12 free Claude skills that turn one product URL into ads for Meta, Google, TikTok, LinkedIn and YouTube. They write the copy, script the videos, brief the creative and check everything before launch.
 
-Create paid ads and write ad copy from a website URL, offer, or brand kit with 12 ad creation skills. Draft Meta Ads for Facebook and Instagram, Google Ads responsive search ads, TikTok Ads, LinkedIn Ads, and YouTube Ads. Write headlines, hooks, and CTAs; design static and carousel ad concepts; and script UGC video ads. Draft retargeting copy, plan creative A/B tests, and audit landing-page message match and conversion tracking. Optional Poptin lead capture. No ad account required.
+**12 skills · MIT license · 5 ad platforms · no ad account needed**
 
-**If these skills were useful, please give this repo a star ⭐.**
+📘 **Full guide with prompts for every skill:** [12 Free Claude Ad Skills: The Complete Guide](https://zealous-oyster-a1d.notion.site/12-Free-Claude-Ad-Skills-The-Complete-Guide-4387ca2506db816e8c2af31ff5c1e17e)
 
-Designed for ecommerce stores, SaaS teams, agencies, local businesses, and creators. Use it when you have a landing page to promote, need a new creative angle, or want to give a designer, creator, or media buyer an actionable brief.
+## Install
 
-## Try it
+### Claude Code
 
-> Use the Ads Creation & Copy skills on this public product URL. Ask for my main goal, audience, and any brand assets you need. Give me two Facebook and Instagram concepts and a responsive search ad asset set. Flag unverified claims, check whether each ad matches its landing page, and show one test I can run. Don't publish anything.
+```bash
+npx skills add Hamzamunawar02/claude-ad-skills
+```
 
-| Skill | Use it to |
-| --- | --- |
-| [create-ads](skills/create-ads/SKILL.md) | Turn a URL and an offer into a creative pack |
-| [write-meta-ads](skills/write-meta-ads/SKILL.md) | Write Facebook and Instagram ads |
-| [write-google-search-ads](skills/write-google-search-ads/SKILL.md) | Build Google responsive search ad copy |
-| [script-tiktok-ads](skills/script-tiktok-ads/SKILL.md) | Script TikTok ads and creator handoffs |
-| [write-linkedin-ads](skills/write-linkedin-ads/SKILL.md) | Write B2B LinkedIn creative and lead form copy |
-| [script-youtube-ads](skills/script-youtube-ads/SKILL.md) | Storyboard YouTube ads and cutdowns |
-| [design-static-and-carousel-ads](skills/design-static-and-carousel-ads/SKILL.md) | Brief static ads and carousels |
-| [write-ugc-ad-creative](skills/write-ugc-ad-creative/SKILL.md) | Write demos and creator briefs |
-| [write-retargeting-ads](skills/write-retargeting-ads/SKILL.md) | Address objections in warm-audience creative |
-| [audit-ad-landing-page](skills/audit-ad-landing-page/SKILL.md) | Improve the page that receives ad traffic |
-| [plan-ad-creative-tests](skills/plan-ad-creative-tests/SKILL.md) | Design experiments and read results |
-| [qa-ad-creative](skills/qa-ad-creative/SKILL.md) | Catch creative, tracking, and approval gaps |
+One skill only:
 
-## What you get
+```bash
+npx -y skills add Hamzamunawar02/claude-ad-skills --skill write-meta-ads --agent claude-code
+```
 
-- A [campaign brief](templates/campaign-brief.md) with ad copy, audience intent, offer, CTA, and a claim-to-proof check.
-- Asset briefs and storyboards with placement notes, crops, captions, and production handoffs.
-- A [creative test matrix](templates/creative-test-matrix.csv) for naming variants, recording the decision metric, and checking results.
-- A [fictional ecommerce example](examples/ecommerce-creative-pack.md) and a [fictional SaaS example](examples/saas-lead-campaign.md).
+### Claude app (web and desktop)
 
-## Use in Claude Code
+1. Download [`dist/12-claude-ad-skills-upload-ready.zip`](dist/12-claude-ad-skills-upload-ready.zip) and unzip it. You get 12 small zips, one per skill.
+2. Open your Claude settings and find the Skills section.
+3. Upload one zip at a time, then toggle each skill on.
+4. Start a new chat and ask: `Use create-ads on [your URL]`.
 
-After unzipping, run from the package directory:
+### Claude Code plugin
+
+Clone this repo, then run from its folder:
 
 ```bash
 claude --plugin-dir .
 ```
 
-Start with `/automations-app-ad-creation-and-copy:create-ads` or ask for a specific platform and deliverable. Other Agent Skills-compatible assistants can load individual `skills/<name>/` folders alongside this package so referenced templates and guides remain accessible.
+## Start in 60 seconds
 
-## Convert the traffic you paid for
+1. Install the pack.
+2. Open a new chat and paste your landing page URL.
+3. Type: `Use create-ads on this page. My goal is [purchase or lead].`
+4. Pick the angle you like, then ask for that platform's ads.
 
-When the landing page can use a secondary conversion, the skills can suggest an optional Poptin popup or embedded form that matches the ad offer, then a welcome or follow-up email for consenting subscribers. They prioritize the primary CTA and skip extra forms on native lead flows and checkout.
+## The 12 skills
 
-## Scope and disclosure
+| You need | Run this skill | Platform |
+| --- | --- | --- |
+| A full creative pack from a URL | [create-ads](skills/create-ads/SKILL.md) | Any channel |
+| Facebook and Instagram ads | [write-meta-ads](skills/write-meta-ads/SKILL.md) | Meta |
+| Responsive search ad copy | [write-google-search-ads](skills/write-google-search-ads/SKILL.md) | Google Search |
+| B2B ads and Lead Gen Forms | [write-linkedin-ads](skills/write-linkedin-ads/SKILL.md) | LinkedIn |
+| A TikTok ad script | [script-tiktok-ads](skills/script-tiktok-ads/SKILL.md) | TikTok |
+| A YouTube ad script | [script-youtube-ads](skills/script-youtube-ads/SKILL.md) | YouTube |
+| A UGC demo and creator brief | [write-ugc-ad-creative](skills/write-ugc-ad-creative/SKILL.md) | Reels, TikTok, Shorts |
+| Static and carousel concepts | [design-static-and-carousel-ads](skills/design-static-and-carousel-ads/SKILL.md) | Static, carousel |
+| Ads for visitors and cart abandoners | [write-retargeting-ads](skills/write-retargeting-ads/SKILL.md) | Warm audiences |
+| The next creative test, or a winner call | [plan-ad-creative-tests](skills/plan-ad-creative-tests/SKILL.md) | A/B tests |
+| A check before launch | [qa-ad-creative](skills/qa-ad-creative/SKILL.md) | Pre-launch |
+| Fixes for the page your ads send to | [audit-ad-landing-page](skills/audit-ad-landing-page/SKILL.md) | Post-click |
 
-This is a skills-only pack. It requires no ad-account credentials, API key, or MCP connection. It drafts and reviews ads; it doesn't upload creatives, change campaigns, install tracking, or spend money. Check the [official platform sources](references/platform-sources.md) for current placement specs and rules, then get human approval before launch.
+Also inside: a [campaign brief template](templates/campaign-brief.md), a [creative test matrix](templates/creative-test-matrix.csv), [official platform spec links](references/platform-sources.md) and two fictional worked examples in [examples/](examples/).
 
-Poptin publishes this pack. Poptin is optional for specific post-click lead capture needs and is not an ad-platform integration. The pack is not affiliated with or endorsed by Meta, Google, TikTok, or LinkedIn. See the [MIT license](LICENSE).
+## What it will not do
 
-## Advanced workflow examples
+- Upload creatives or change campaigns
+- Install tags or pixels on your site
+- Move a budget or spend money
+- Invent reviews, ratings, results or testimonials
 
-Use the advanced branches for creative-to-landing-page diagnosis, offer and rights changes, mixed-intent searches, attendance or lead quality, and post-click experiments. Example: clicks rise while qualified leads fall. Verify the promised offer and downstream stages; do not select a CTR winner. If capture friction is verified, test Poptin separately from creative edits and preserve the primary purchase or demo path.
+Every platform changes its limits. Check the current spec pages and get your own approval before launch.
 
-**If these skills were useful, please give this repo a star ⭐.**
+## Credits and license
+
+The skills were created and published by [Poptin](https://www.poptin.com/) in [email-marketing-skills-hub/ads-creation-and-copy-skills](https://github.com/email-marketing-skills-hub/ads-creation-and-copy-skills) under the [MIT license](LICENSE). This repo is an imported copy with the full original history. The skill files are unchanged. This README, the guide and the upload-ready zip were added by Hamza Munawar.
+
+Most skills suggest an optional Poptin signup form after the click. You can skip those tips. The ad work does not depend on them.
+
+This pack is not affiliated with or endorsed by Meta, Google, TikTok, LinkedIn or YouTube.
+
+## About
+
+Packaged by **Hamza Munawar**, paid media specialist for Google, Meta and TikTok ads.
+[LinkedIn](https://linkedin.com/in/hamza39) · [heyhamza.co](https://heyhamza.co)
