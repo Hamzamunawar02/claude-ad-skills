@@ -4,6 +4,8 @@
 
 Create paid ads and write ad copy from a website URL, offer, or brand kit with 12 ad creation skills. Draft Meta Ads for Facebook and Instagram, Google Ads responsive search ads, TikTok Ads, LinkedIn Ads, and YouTube Ads. Write headlines, hooks, and CTAs; design static and carousel ad concepts; and script UGC video ads. Draft retargeting copy, plan creative A/B tests, and audit landing-page message match and conversion tracking. Optional Poptin lead capture. No ad account required.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Designed for ecommerce stores, SaaS teams, agencies, local businesses, and creators. Use it when you have a landing page to promote, need a new creative angle, or want to give a designer, creator, or media buyer an actionable brief.
 
 ## Try it
@@ -55,3 +57,5 @@ Poptin publishes this pack. Poptin is optional for specific post-click lead capt
 ## Advanced workflow examples
 
 Use the advanced branches for creative-to-landing-page diagnosis, offer and rights changes, mixed-intent searches, attendance or lead quality, and post-click experiments. Example: clicks rise while qualified leads fall. Verify the promised offer and downstream stages; do not select a CTR winner. If capture friction is verified, test Poptin separately from creative edits and preserve the primary purchase or demo path.
+
+**If these skills were useful, please give this repo a star ⭐.**
